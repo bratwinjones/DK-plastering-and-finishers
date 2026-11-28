@@ -4,20 +4,20 @@ import { motion } from 'motion/react';
 import { home } from 'virtual:content';
 
 const galleryImages = [
-  '/airo-assets/images/gallery/project-1',
-  '/airo-assets/images/gallery/project-2',
-  '/airo-assets/images/gallery/project-3',
-  '/airo-assets/images/gallery/project-4',
-  '/airo-assets/images/gallery/project-5',
-  '/airo-assets/images/gallery/project-6',
+  '/assets/uploads/projects/interior-replaster.jpg',
+  '/assets/uploads/projects/exterior-render.jpg',
+  '/assets/uploads/projects/skim-texture.jpg',
+  '/assets/uploads/projects/onsite-crew.jpg',
+  '/assets/uploads/projects/interior-finish.jpg',
+  '/assets/uploads/projects/exterior-finish.jpg',
 ];
 
 const serviceImages = [
-  '/airo-assets/images/services/interior-plastering',
-  '/airo-assets/images/services/exterior-plastering',
-  '/airo-assets/images/services/skimming-smoothing',
-  '/airo-assets/images/services/waterproofing',
-  '/airo-assets/images/services/repairs-patching',
+  '/assets/uploads/projects/room-plastering.jpg',
+  '/assets/uploads/projects/render-scaffold.jpg',
+  '/assets/uploads/projects/fireplace-skimming.jpg',
+  '/assets/uploads/projects/plastic-sheeting.jpg',
+  '/assets/uploads/projects/brick-repairs.jpg',
 ];
 
 const fadeUp = {
@@ -46,8 +46,8 @@ export default function HomePage() {
         {/* ─── HERO ─── */}
         <section className="relative min-h-[88vh] flex items-center overflow-hidden">
           <img
-            src="/airo-assets/images/pages/home/hero"
-            alt="Smooth plastered wall interior"
+            src="/assets/uploads/projects/hero-home.jpg"
+            alt="Freshly rendered exterior of a new build extension"
             className="absolute inset-0 w-full h-full object-cover"
             loading="eager"
             fetchPriority="high"
@@ -316,14 +316,16 @@ export default function HomePage() {
 
                   {/* Author */}
                   <div className="flex items-center gap-3 pt-2 border-t border-border">
-                    <img
-                      src={item.avatarSlot}
-                      alt={item.name}
-                      className="w-10 h-10 rounded-full object-cover shrink-0 border border-border"
-                      loading="lazy"
-                      width={40}
-                      height={40}
-                    />
+                    <span
+                      aria-hidden="true"
+                      className="w-10 h-10 rounded-full shrink-0 border border-border bg-accent/15 flex items-center justify-center text-sm font-bold text-accent"
+                    >
+                      {item.name
+                        .split(' ')
+                        .map((n: string) => n[0])
+                        .slice(0, 2)
+                        .join('')}
+                    </span>
                     <div>
                       <p className="text-sm font-bold text-primary leading-tight">{item.name}</p>
                       <p className="text-xs text-muted-foreground">{item.location}</p>
