@@ -5,11 +5,11 @@ import { CheckCircle } from 'lucide-react';
 import { services } from 'virtual:content';
 
 const serviceImages = [
-  '/airo-assets/images/services/interior-plastering',
-  '/airo-assets/images/services/exterior-plastering',
-  '/airo-assets/images/services/skimming-smoothing',
-  '/airo-assets/images/services/waterproofing',
-  '/airo-assets/images/services/repairs-patching',
+  '/assets/uploads/projects/room-plastering.jpg',
+  '/assets/uploads/projects/render-scaffold.jpg',
+  '/assets/uploads/projects/fireplace-skimming.jpg',
+  '/assets/uploads/projects/plastic-sheeting.jpg',
+  '/assets/uploads/projects/brick-repairs.jpg',
 ];
 
 const fadeUp = {

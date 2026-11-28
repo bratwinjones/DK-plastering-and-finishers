@@ -30,8 +30,8 @@ export default function AboutPage() {
         {/* ─── HERO ─── */}
         <section className="relative min-h-[60vh] flex items-end overflow-hidden">
           <img
-            src="/airo-assets/images/pages/about/hero"
-            alt="DK Plastering team at work"
+            src="/assets/uploads/projects/about-hero.jpg"
+            alt="New build in progress — plastering and finishing work"
             className="absolute inset-0 w-full h-full object-cover"
             loading="eager"
             fetchPriority="high"
@@ -89,8 +89,8 @@ export default function AboutPage() {
                 className="overflow-hidden rounded-xl shadow-lg"
               >
                 <img
-                  src="/airo-assets/images/pages/about/craftsmanship"
-                  alt="Plasterer applying plaster to a wall"
+                  src="/assets/uploads/projects/about-craftsmanship.jpg"
+                  alt="Craftsman finishing a stone fireplace surround"
                   className="w-full h-[420px] object-cover"
                   loading="lazy"
                 />

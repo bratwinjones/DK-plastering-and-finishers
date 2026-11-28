@@ -6,20 +6,20 @@ import { gallery } from 'virtual:content';
 // Before/after image pairs per project (in category order)
 const projectImages: Record<string, { before: string; after: string }> = {
   'proj-int-1': {
-    before: '/airo-assets/images/gallery/before-cracks',
-    after: '/airo-assets/images/gallery/after-smooth-interior',
+    before: '/assets/uploads/projects/brick-repairs.jpg',
+    after: '/assets/uploads/projects/after-lounge.jpg',
   },
   'proj-int-2': {
-    before: '/airo-assets/images/gallery/project-4',
-    after: '/airo-assets/images/gallery/project-1',
+    before: '/assets/uploads/projects/onsite-crew.jpg',
+    after: '/assets/uploads/projects/interior-replaster.jpg',
   },
   'proj-ext-1': {
-    before: '/airo-assets/images/gallery/before-rough-exterior',
-    after: '/airo-assets/images/gallery/after-exterior-render',
+    before: '/assets/uploads/projects/before-exterior.jpg',
+    after: '/assets/uploads/projects/after-exterior.jpg',
   },
   'proj-skim-1': {
-    before: '/airo-assets/images/gallery/before-old-walls',
-    after: '/airo-assets/images/gallery/after-skimmed-room',
+    before: '/assets/uploads/projects/before-bedroom.jpg',
+    after: '/assets/uploads/projects/room-plastering.jpg',
   },
 };
 
@@ -116,7 +116,7 @@ export default function GalleryPage() {
                             <div className="flex flex-col gap-2">
                               <div className="overflow-hidden rounded-lg shadow-sm border border-border">
                                 <img
-                                  src={imgs?.before ?? '/airo-assets/images/gallery/project-4'}
+                                  src={imgs?.before ?? '/assets/uploads/projects/onsite-crew.jpg'}
                                   alt={project.beforeAlt}
                                   className="w-full h-52 object-cover"
                                   loading="lazy"
@@ -131,7 +131,7 @@ export default function GalleryPage() {
                             <div className="flex flex-col gap-2">
                               <div className="overflow-hidden rounded-lg shadow-sm border border-border">
                                 <img
-                                  src={imgs?.after ?? '/airo-assets/images/gallery/project-1'}
+                                  src={imgs?.after ?? '/assets/uploads/projects/interior-replaster.jpg'}
                                   alt={project.afterAlt}
                                   className="w-full h-52 object-cover"
                                   loading="lazy"
@@ -186,12 +186,12 @@ export default function GalleryPage() {
               className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"
             >
               {[
-                { slot: '/airo-assets/images/gallery/project-1', label: 'Interior Plastering', alt: 'Finished interior plastered room' },
-                { slot: '/airo-assets/images/gallery/project-2', label: 'Exterior Render', alt: 'Exterior rendered Cape Town home' },
-                { slot: '/airo-assets/images/gallery/project-3', label: 'Skim Coat Finish', alt: 'Smooth skim coat plaster wall' },
-                { slot: '/airo-assets/images/gallery/project-4', label: 'On-Site Work', alt: 'Plastering contractor at work' },
-                { slot: '/airo-assets/images/gallery/project-5', label: 'Interior Finish', alt: 'Renovated interior with fresh plaster' },
-                { slot: '/airo-assets/images/gallery/project-6', label: 'Exterior Finish', alt: 'Completed exterior plastering project' },
+                { slot: '/assets/uploads/projects/interior-replaster.jpg', label: 'Interior Plastering', alt: 'Finished interior plastered room' },
+                { slot: '/assets/uploads/projects/exterior-render.jpg', label: 'Exterior Render', alt: 'Exterior rendered Cape Town home' },
+                { slot: '/assets/uploads/projects/skim-texture.jpg', label: 'Skim Coat Finish', alt: 'Smooth skim coat plaster wall' },
+                { slot: '/assets/uploads/projects/onsite-crew.jpg', label: 'On-Site Work', alt: 'Plastering contractor at work' },
+                { slot: '/assets/uploads/projects/interior-finish.jpg', label: 'Interior Finish', alt: 'Renovated interior with fresh plaster' },
+                { slot: '/assets/uploads/projects/exterior-finish.jpg', label: 'Exterior Finish', alt: 'Completed exterior plastering project' },
               ].map((item, i) => (
                 <motion.div
                   key={i}

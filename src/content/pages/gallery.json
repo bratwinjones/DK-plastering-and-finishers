@@ -22,7 +22,7 @@
           "title": "Lounge Replaster",
           "location": "Claremont, Cape Town",
           "description": "Full interior replaster of a lounge and dining area in a 1980s home. Walls stripped, re-bonded, and finished to a smooth paint-ready surface.",
-          "beforeAlt": "Cracked and damaged lounge walls before plastering",
+          "beforeAlt": "Old damaged brick walls before replastering",
           "afterAlt": "Smooth finished lounge walls after plastering"
         },
         {
@@ -30,7 +30,7 @@
           "title": "New Build Interior",
           "location": "Pinelands, Cape Town",
           "description": "Interior plastering for a new residential build — all walls and ceilings plastered and finished ahead of painting.",
-          "beforeAlt": "Bare brick interior walls before plastering",
+          "beforeAlt": "Interior under construction before final plastering",
           "afterAlt": "Smooth plastered interior walls ready for paint"
         }
       ]
@@ -58,8 +58,8 @@
           "title": "Bedroom Skim Coat",
           "location": "Observatory, Cape Town",
           "description": "Skim coat applied over existing plaster in three bedrooms of an older home. Walls transformed from rough and uneven to perfectly smooth.",
-          "beforeAlt": "Old rough uneven bedroom walls before skimming",
-          "afterAlt": "Smooth skimmed bedroom walls after finishing"
+          "beforeAlt": "Rough uneven interior wall before skimming",
+          "afterAlt": "Smooth plastered walls after skimming"
         }
       ]
     }
