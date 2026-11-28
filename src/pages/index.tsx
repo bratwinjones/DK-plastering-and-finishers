@@ -96,35 +96,25 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ─── DIAGONAL DIVIDER ─── */}
-        <div className="relative h-16 bg-background overflow-hidden -mt-1">
-          <svg
-            viewBox="0 0 1440 64"
-            preserveAspectRatio="none"
-            className="absolute inset-0 w-full h-full"
-            aria-hidden="true"
-          >
-            <polygon points="0,64 1440,0 1440,64" fill="hsl(var(--background))" />
-          </svg>
-        </div>
-
-        {/* ─── STATS BAND ─── */}
-        <section className="bg-background py-10 border-b border-border">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              variants={stagger}
-              className="grid grid-cols-2 lg:grid-cols-4 gap-8"
-            >
-              {home.stats.items.map((stat) => (
-                <motion.div key={stat.id} variants={fadeUp} className="text-center">
-                  <p className="text-3xl sm:text-4xl font-bold text-primary">{stat.value}</p>
-                  <p className="text-sm text-muted-foreground mt-1 font-medium">{stat.label}</p>
-                </motion.div>
-              ))}
-            </motion.div>
+        {/* ─── STATS RIBBON ─── */}
+        <section
+          aria-label="Company highlights"
+          className="bg-primary border-y border-white/10 py-4 overflow-hidden"
+        >
+          <div className="flex w-max animate-[marquee_30s_linear_infinite] motion-reduce:animate-none">
+            {[0, 1].map((copy) => (
+              <div key={copy} className="flex shrink-0" aria-hidden={copy === 1 ? 'true' : undefined}>
+                {home.stats.items.map((stat) => (
+                  <div key={stat.id} className="flex items-baseline gap-2.5 px-7 whitespace-nowrap">
+                    <span className="text-xl sm:text-2xl font-bold text-white">{stat.value}</span>
+                    <span className="text-xs sm:text-sm font-semibold uppercase tracking-widest text-accent">
+                      {stat.label}
+                    </span>
+                    <span className="text-white/25 pl-4" aria-hidden="true">◆</span>
+                  </div>
+                ))}
+              </div>
+            ))}
           </div>
         </section>
 
