@@ -13,9 +13,13 @@ const projectImages: Record<string, { before: string; after: string }> = {
     before: '/assets/uploads/projects/onsite-crew.jpg',
     after: '/assets/uploads/projects/interior-replaster.jpg',
   },
+  'proj-int-3': {
+    before: '/assets/uploads/projects/fireplace-before.jpg',
+    after: '/assets/uploads/projects/fireplace-after.jpg',
+  },
   'proj-ext-1': {
     before: '/assets/uploads/projects/before-exterior.jpg',
-    after: '/assets/uploads/projects/after-exterior.jpg',
+    after: '/assets/uploads/projects/exterior-finish.jpg',
   },
   'proj-skim-1': {
     before: '/assets/uploads/projects/before-bedroom.jpg',
