@@ -32,6 +32,14 @@
           "description": "Interior plastering for a new residential build — all walls and ceilings plastered and finished ahead of painting.",
           "beforeAlt": "Interior under construction before final plastering",
           "afterAlt": "Smooth plastered interior walls ready for paint"
+        },
+        {
+          "id": "proj-int-3",
+          "title": "Fireplace & Braai Room",
+          "location": "Cape Town",
+          "description": "Full fireplace re-render — bare brick and uneven mortar brought back to a smooth, paint-ready cement finish.",
+          "beforeAlt": "Bare brick fireplace before re-rendering",
+          "afterAlt": "Smooth rendered fireplace finish after plastering"
         }
       ]
     },
