@@ -48,7 +48,7 @@ export default function HomePage() {
           <img
             src="/assets/uploads/projects/hero-home.jpg"
             alt="DK Plastering team plastering the exterior walls of a building on site"
-            className="absolute inset-0 w-full h-full object-cover"
+            className="absolute inset-0 w-full h-full object-cover object-[75%_center]"
             loading="eager"
             fetchPriority="high"
           />
