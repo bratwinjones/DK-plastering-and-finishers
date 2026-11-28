@@ -47,7 +47,7 @@ export default function HomePage() {
         <section className="relative min-h-[88vh] flex items-center overflow-hidden">
           <img
             src="/assets/uploads/projects/hero-home.jpg"
-            alt="Freshly rendered exterior of a new build extension"
+            alt="DK Plastering team plastering the exterior walls of a building on site"
             className="absolute inset-0 w-full h-full object-cover"
             loading="eager"
             fetchPriority="high"
