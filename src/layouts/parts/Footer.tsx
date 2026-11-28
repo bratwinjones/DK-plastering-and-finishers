@@ -10,11 +10,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {/* Brand */}
           <div className="flex flex-col gap-4">
-            <img
-              src="/airo-assets/images/logo/horizontal/dark"
-              alt="DK Plastering and Finishers"
-              className="block h-auto max-h-10 w-auto max-w-[180px] object-contain"
-            />
+            {/* White pill keeps the navy logo readable on the dark footer */}
+            <div className="self-start bg-white rounded-lg px-3 py-2 inline-flex">
+              <img
+                src="/assets/uploads/dk-plastering-logo.png"
+                alt="DK Plastering and Finishers"
+                className="block h-auto max-h-10 w-auto max-w-[180px] object-contain"
+              />
+            </div>
             <p className="text-sm text-secondary leading-relaxed max-w-xs">
               Expert plastering and finishing services for Cape Town homeowners. Quality craftsmanship, every time.
             </p>
