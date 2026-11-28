@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "title": "Contact Us — DK Plastering and Finishers",
+    "description": "Get in touch with DK Plastering and Finishers for a free quote on plastering and finishing work in Cape Town. Call, email, or fill in our quote request form."
+  },
+  "hero": {
+    "label": "Get in Touch",
+    "heading": "Request a Free Quote",
+    "subheading": "Fill in the form below and we'll get back to you within one business day. Prefer to call? We're available Monday to Friday, 7am–5pm."
+  },
+  "details": {
+    "heading": "Contact Details",
+    "phone": "+27 21 000 0000",
+    "email": "info@dkplastering.co.za",
+    "address": "Cape Town, Western Cape",
+    "hours": [
+      {
+        "id": "hrs-1",
+        "days": "Monday – Friday",
+        "time": "7:00am – 5:00pm"
+      },
+      {
+        "id": "hrs-2",
+        "days": "Saturday",
+        "time": "8:00am – 1:00pm"
+      },
+      {
+        "id": "hrs-3",
+        "days": "Sunday",
+        "time": "Closed"
+      }
+    ],
+    "serviceArea": "We serve Cape Town and surrounding areas including the Southern Suburbs, Northern Suburbs, City Bowl, Atlantic Seaboard, and the Winelands."
+  },
+  "form": {
+    "heading": "Quote Request Form",
+    "subheading": "Tell us about your project and we'll be in touch with a free, no-obligation quote.",
+    "successMessage": "Thanks for getting in touch! We'll review your request and get back to you within one business day.",
+    "errorMessage": "Something went wrong. Please try again or call us directly."
+  }
+}

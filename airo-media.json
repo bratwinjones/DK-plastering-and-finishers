@@ -1,0 +1,669 @@
+{
+  "services/skimming-smoothing": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1371313895",
+    "searchQuery": "wall skimming skim coat smooth plaster finish",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2295006201",
+      "https://img1.wsimg.com/isteam/getty/2293651337",
+      "https://img1.wsimg.com/isteam/getty/1374578693"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:01:29.045Z",
+    "lastUpdated": "2026-11-25T11:01:29.045Z",
+    "gettyId": "1371313895",
+    "alternativeGettyIds": [
+      "2295006201",
+      "2293651337",
+      "1374578693"
+    ]
+  },
+  "gallery/project-2": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/185216372",
+    "searchQuery": "exterior rendered house Cape Town modern residential",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1895235029",
+      "https://img1.wsimg.com/isteam/getty/2201081016",
+      "https://img1.wsimg.com/isteam/getty/1205025318"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:01:30.514Z",
+    "lastUpdated": "2026-11-25T11:01:30.514Z",
+    "gettyId": "185216372",
+    "alternativeGettyIds": [
+      "1895235029",
+      "2201081016",
+      "1205025318"
+    ]
+  },
+  "services/interior-plastering": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1374578693",
+    "searchQuery": "interior plastering wall smooth finish residential",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2262168512",
+      "https://img1.wsimg.com/isteam/getty/2233289569",
+      "https://img1.wsimg.com/isteam/getty/2161583639"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:01:30.520Z",
+    "lastUpdated": "2026-11-25T11:01:30.520Z",
+    "gettyId": "1374578693",
+    "alternativeGettyIds": [
+      "2262168512",
+      "2233289569",
+      "2161583639"
+    ]
+  },
+  "gallery/project-6": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/459091889",
+    "searchQuery": "building construction plastering exterior wall render finish",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2258513159",
+      "https://img1.wsimg.com/isteam/getty/2241086892",
+      "https://img1.wsimg.com/isteam/getty/2287522999"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:01:30.527Z",
+    "lastUpdated": "2026-11-25T11:01:30.527Z",
+    "gettyId": "459091889",
+    "alternativeGettyIds": [
+      "2258513159",
+      "2241086892",
+      "2287522999"
+    ]
+  },
+  "gallery/project-4": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/951131132",
+    "searchQuery": "plastering contractor worker applying plaster wall",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2303114857",
+      "https://img1.wsimg.com/isteam/getty/966261704",
+      "https://img1.wsimg.com/isteam/getty/2206523566"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:01:30.533Z",
+    "lastUpdated": "2026-11-25T11:01:30.533Z",
+    "gettyId": "951131132",
+    "alternativeGettyIds": [
+      "2303114857",
+      "966261704",
+      "2206523566"
+    ]
+  },
+  "services/waterproofing": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1438932215",
+    "searchQuery": "waterproofing wall coating exterior building protection",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2267248732",
+      "https://img1.wsimg.com/isteam/getty/2214234468",
+      "https://img1.wsimg.com/isteam/getty/2148182079"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:01:30.543Z",
+    "lastUpdated": "2026-11-25T11:01:30.543Z",
+    "gettyId": "1438932215",
+    "alternativeGettyIds": [
+      "2267248732",
+      "2214234468",
+      "2148182079"
+    ]
+  },
+  "services/exterior-plastering": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2227814821",
+    "searchQuery": "exterior house render plastering facade residential",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1438932215",
+      "https://img1.wsimg.com/isteam/getty/1957218504",
+      "https://img1.wsimg.com/isteam/getty/2169878106"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:01:34.356Z",
+    "lastUpdated": "2026-11-25T11:01:34.356Z",
+    "gettyId": "2227814821",
+    "alternativeGettyIds": [
+      "1438932215",
+      "1957218504",
+      "2169878106"
+    ]
+  },
+  "gallery/project-3": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2287523010",
+    "searchQuery": "smooth plaster wall texture detail close up",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1419758158",
+      "https://img1.wsimg.com/isteam/getty/2300357839",
+      "https://img1.wsimg.com/isteam/getty/2233945701"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:01:34.366Z",
+    "lastUpdated": "2026-11-25T11:01:34.366Z",
+    "gettyId": "2287523010",
+    "alternativeGettyIds": [
+      "1419758158",
+      "2300357839",
+      "2233945701"
+    ]
+  },
+  "gallery/project-5": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2226473073",
+    "searchQuery": "renovated home interior fresh plaster paint ready walls",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1455965318",
+      "https://img1.wsimg.com/isteam/getty/951131132",
+      "https://img1.wsimg.com/isteam/getty/1094565074"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:01:34.372Z",
+    "lastUpdated": "2026-11-25T11:01:34.372Z",
+    "gettyId": "2226473073",
+    "alternativeGettyIds": [
+      "1455965318",
+      "951131132",
+      "1094565074"
+    ]
+  },
+  "pages/home/hero": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/83267614",
+    "searchQuery": "smooth plastered wall interior residential finishing Cape Town",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2181439973",
+      "https://img1.wsimg.com/isteam/getty/116378456",
+      "https://img1.wsimg.com/isteam/getty/129179265",
+      "https://img1.wsimg.com/isteam/getty/478168425"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:01:34.381Z",
+    "lastUpdated": "2026-11-25T11:01:34.381Z",
+    "gettyId": "83267614",
+    "alternativeGettyIds": [
+      "2181439973",
+      "116378456",
+      "129179265",
+      "478168425"
+    ]
+  },
+  "gallery/project-1": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1448705254",
+    "searchQuery": "finished plastered room interior clean white walls",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2292809597",
+      "https://img1.wsimg.com/isteam/getty/1419758158",
+      "https://img1.wsimg.com/isteam/getty/1094565074"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:01:34.385Z",
+    "lastUpdated": "2026-11-25T11:01:34.385Z",
+    "gettyId": "1448705254",
+    "alternativeGettyIds": [
+      "2292809597",
+      "1419758158",
+      "1094565074"
+    ]
+  },
+  "services/repairs-patching": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2237429010",
+    "searchQuery": "wall repair patching plaster crack repair residential",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1154745382",
+      "https://img1.wsimg.com/isteam/getty/2240950836",
+      "https://img1.wsimg.com/isteam/getty/1820670940"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:01:34.390Z",
+    "lastUpdated": "2026-11-25T11:01:34.390Z",
+    "gettyId": "2237429010",
+    "alternativeGettyIds": [
+      "1154745382",
+      "2240950836",
+      "1820670940"
+    ]
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-transparent-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png",
+    "searchQuery": "horizontal",
+    "alternatives": [
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/c11ae907-7001-4fb0-8d82-961e2b33e172/transparent-aeceb181-3545-430b-b263-65f30d151f58/logo-logo.png"
+    ],
+    "logoSourceMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-transparent-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png": {
+        "sessionId": "de2d8161-6d03-4bc8-aa86-717071881ffe",
+        "logoId": "c621526b-ca25-4cfd-a8db-433e63ecc948",
+        "groupId": "ddc93cdb-ffb4-4da3-b871-4848aeabf94e"
+      },
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/c11ae907-7001-4fb0-8d82-961e2b33e172/transparent-aeceb181-3545-430b-b263-65f30d151f58/logo-logo.png": {
+        "sessionId": "c11ae907-7001-4fb0-8d82-961e2b33e172",
+        "logoId": "aeceb181-3545-430b-b263-65f30d151f58",
+        "groupId": "ddc93cdb-ffb4-4da3-b871-4848aeabf94e"
+      }
+    },
+    "logoGroupId": "ddc93cdb-ffb4-4da3-b871-4848aeabf94e",
+    "solidUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-transparent-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-original-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png",
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/c11ae907-7001-4fb0-8d82-961e2b33e172/transparent-aeceb181-3545-430b-b263-65f30d151f58/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/c11ae907-7001-4fb0-8d82-961e2b33e172/original-aeceb181-3545-430b-b263-65f30d151f58/logo-logo.png"
+    },
+    "mockupUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-transparent-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-transparent-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png"
+    },
+    "landscapeMockupUrlMap": {},
+    "productMockupsMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-transparent-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-mockup-mug-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-mockup-card-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-mockup-tshirt-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-mockup-box-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png"
+        }
+      ]
+    },
+    "productMockups": [
+      {
+        "type": "mug",
+        "label": "Mug",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-mockup-mug-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png"
+      },
+      {
+        "type": "card",
+        "label": "Business Card",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-mockup-card-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png"
+      },
+      {
+        "type": "tshirt",
+        "label": "T-Shirt",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-mockup-tshirt-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png"
+      },
+      {
+        "type": "box",
+        "label": "Packaging",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-mockup-box-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png"
+      }
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:02:07.686Z",
+    "lastUpdated": "2026-11-25T11:02:40.014Z",
+    "surfaceMode": "dark",
+    "generatedForSurfaceColor": "#1c2526",
+    "lightSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-transparent-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/c11ae907-7001-4fb0-8d82-961e2b33e172/transparent-aeceb181-3545-430b-b263-65f30d151f58/logo-logo.png"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/269eef2b-12b8-4721-b072-16925b394faa/favicon-transparent-f698b22e-2c94-4d3c-a795-41f9dfca4a39/logo-logo.png",
+    "searchQuery": "favicon",
+    "alternatives": [],
+    "logoSourceMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/269eef2b-12b8-4721-b072-16925b394faa/favicon-transparent-f698b22e-2c94-4d3c-a795-41f9dfca4a39/logo-logo.png": {
+        "sessionId": "269eef2b-12b8-4721-b072-16925b394faa",
+        "logoId": "f698b22e-2c94-4d3c-a795-41f9dfca4a39",
+        "groupId": "ddc93cdb-ffb4-4da3-b871-4848aeabf94e"
+      }
+    },
+    "logoGroupId": "ddc93cdb-ffb4-4da3-b871-4848aeabf94e",
+    "solidUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/269eef2b-12b8-4721-b072-16925b394faa/favicon-transparent-f698b22e-2c94-4d3c-a795-41f9dfca4a39/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/269eef2b-12b8-4721-b072-16925b394faa/favicon-original-f698b22e-2c94-4d3c-a795-41f9dfca4a39/logo-logo.png"
+    },
+    "userModified": false,
+    "createdAt": "2026-11-25T11:02:20.100Z",
+    "lastUpdated": "2026-11-25T11:02:36.203Z",
+    "surfaceMode": "light",
+    "generatedForSurfaceColor": "#ffffff",
+    "lightSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/269eef2b-12b8-4721-b072-16925b394faa/favicon-transparent-f698b22e-2c94-4d3c-a795-41f9dfca4a39/logo-logo.png"
+  },
+  "gallery/before-cracks": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2273302540",
+    "searchQuery": "cracked damaged plaster wall before repair",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2237429010",
+      "https://img1.wsimg.com/isteam/getty/2246432922",
+      "https://img1.wsimg.com/isteam/getty/2158406626"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:07:01.545Z",
+    "lastUpdated": "2026-11-25T11:07:01.545Z",
+    "gettyId": "2273302540",
+    "alternativeGettyIds": [
+      "2237429010",
+      "2246432922",
+      "2158406626"
+    ]
+  },
+  "gallery/after-smooth-interior": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2157776453",
+    "searchQuery": "smooth freshly plastered white interior wall finished",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2301883349",
+      "https://img1.wsimg.com/isteam/getty/2269533017",
+      "https://img1.wsimg.com/isteam/getty/131914953"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:07:11.788Z",
+    "lastUpdated": "2026-11-25T11:07:11.788Z",
+    "gettyId": "2157776453",
+    "alternativeGettyIds": [
+      "2301883349",
+      "2269533017",
+      "131914953"
+    ]
+  },
+  "gallery/before-rough-exterior": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2292608439",
+    "searchQuery": "rough unfinished exterior wall before plastering render",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2293724227",
+      "https://img1.wsimg.com/isteam/getty/2256174160",
+      "https://img1.wsimg.com/isteam/getty/2301818854"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:07:19.213Z",
+    "lastUpdated": "2026-11-25T11:07:19.213Z",
+    "gettyId": "2292608439",
+    "alternativeGettyIds": [
+      "2293724227",
+      "2256174160",
+      "2301818854"
+    ]
+  },
+  "gallery/after-exterior-render": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2281106431",
+    "searchQuery": "clean rendered exterior house wall smooth finish modern",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/109350266",
+      "https://img1.wsimg.com/isteam/getty/2284502541",
+      "https://img1.wsimg.com/isteam/getty/1365074762"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:07:31.132Z",
+    "lastUpdated": "2026-11-25T11:07:31.132Z",
+    "gettyId": "2281106431",
+    "alternativeGettyIds": [
+      "109350266",
+      "2284502541",
+      "1365074762"
+    ]
+  },
+  "gallery/before-old-walls": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2251385460",
+    "searchQuery": "old peeling paint rough uneven interior walls before renovation",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2284049660",
+      "https://img1.wsimg.com/isteam/getty/2248140108",
+      "https://img1.wsimg.com/isteam/getty/2220065669"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:07:41.167Z",
+    "lastUpdated": "2026-11-25T11:07:41.167Z",
+    "gettyId": "2251385460",
+    "alternativeGettyIds": [
+      "2284049660",
+      "2248140108",
+      "2220065669"
+    ]
+  },
+  "gallery/after-skimmed-room": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2159485635",
+    "searchQuery": "freshly skimmed smooth walls bright renovated room interior",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/109350294",
+      "https://img1.wsimg.com/isteam/getty/2191484388",
+      "https://img1.wsimg.com/isteam/getty/1335865383"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:07:51.740Z",
+    "lastUpdated": "2026-11-25T11:07:51.740Z",
+    "gettyId": "2159485635",
+    "alternativeGettyIds": [
+      "109350294",
+      "2191484388",
+      "1335865383"
+    ]
+  },
+  "pages/about/hero": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2151740798",
+    "searchQuery": "professional plastering contractor team working on site Cape Town",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/595350115",
+      "https://img1.wsimg.com/isteam/getty/1852672849",
+      "https://img1.wsimg.com/isteam/getty/944619256"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:11:07.381Z",
+    "lastUpdated": "2026-11-25T11:11:07.381Z",
+    "gettyId": "2151740798",
+    "alternativeGettyIds": [
+      "595350115",
+      "1852672849",
+      "944619256"
+    ]
+  },
+  "pages/about/craftsmanship": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2240950836",
+    "searchQuery": "skilled tradesperson applying plaster wall close up craftsmanship",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1370937076",
+      "https://img1.wsimg.com/isteam/getty/1407100017",
+      "https://img1.wsimg.com/isteam/getty/2259532996"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:11:17.699Z",
+    "lastUpdated": "2026-11-25T11:11:17.699Z",
+    "gettyId": "2240950836",
+    "alternativeGettyIds": [
+      "1370937076",
+      "1407100017",
+      "2259532996"
+    ]
+  },
+  "testimonials/sarah-van-der-berg": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/818612864",
+    "searchQuery": "smiling woman homeowner portrait South Africa",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1077186964",
+      "https://img1.wsimg.com/isteam/getty/1598311095"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:22:36.199Z",
+    "lastUpdated": "2026-11-25T11:22:36.199Z",
+    "gettyId": "818612864",
+    "alternativeGettyIds": [
+      "1077186964",
+      "1598311095"
+    ]
+  },
+  "testimonials/mark-hendricks": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1778368751",
+    "searchQuery": "smiling middle aged man homeowner portrait confident",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/856410942",
+      "https://img1.wsimg.com/isteam/getty/1417035631"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:22:47.588Z",
+    "lastUpdated": "2026-11-25T11:22:47.588Z",
+    "gettyId": "1778368751",
+    "alternativeGettyIds": [
+      "856410942",
+      "1417035631"
+    ]
+  },
+  "testimonials/priya-naidoo": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1347544403",
+    "searchQuery": "smiling Indian woman professional portrait friendly",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2233745287",
+      "https://img1.wsimg.com/isteam/getty/2260851250"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:22:53.995Z",
+    "lastUpdated": "2026-11-25T11:22:53.995Z",
+    "gettyId": "1347544403",
+    "alternativeGettyIds": [
+      "2233745287",
+      "2260851250"
+    ]
+  },
+  "testimonials/james-olivier": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/856410942",
+    "searchQuery": "smiling man portrait casual friendly homeowner",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1778368751",
+      "https://img1.wsimg.com/isteam/getty/2166235563"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:23:03.171Z",
+    "lastUpdated": "2026-11-25T11:23:03.171Z",
+    "gettyId": "856410942",
+    "alternativeGettyIds": [
+      "1778368751",
+      "2166235563"
+    ]
+  },
+  "testimonials/anita-botha": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2233625134",
+    "searchQuery": "smiling woman portrait 40s friendly approachable",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/856410952",
+      "https://img1.wsimg.com/isteam/getty/1396917000"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:23:09.097Z",
+    "lastUpdated": "2026-11-25T11:23:09.097Z",
+    "gettyId": "2233625134",
+    "alternativeGettyIds": [
+      "856410952",
+      "1396917000"
+    ]
+  },
+  "testimonials/tariq-davids": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1062523166",
+    "searchQuery": "smiling man portrait Cape Malay South African friendly",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/477819975",
+      "https://img1.wsimg.com/isteam/getty/1417035631"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-25T11:23:17.600Z",
+    "lastUpdated": "2026-11-25T11:23:17.600Z",
+    "gettyId": "1062523166",
+    "alternativeGettyIds": [
+      "477819975",
+      "1417035631"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+# Cloudflare Pages configuration for DK Plastering and Finishers.
+# This file is read by Cloudflare when the project is deployed from GitHub.
+#
+# - The site is built as a static Vite app (output in dist/client).
+# - The contact form is handled by the Pages Function in functions/api/contact.
+# - No API keys live in this file; the Inbox API key is set as a secret in the
+#   Cloudflare dashboard (Pages → Settings → Variables → Production Secrets).
+
+name = "dkplasteringandfinishers"
+compatibility_date = "2025-09-25"
+
+# The pages_build_output_dir lets you deploy the built static assets from
+# dist/client while still using the functions/ directory for dynamic routes.
+pages_build_output_dir = "dist/client"

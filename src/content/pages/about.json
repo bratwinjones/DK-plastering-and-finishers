@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "title": "About Us — DK Plastering and Finishers",
+    "description": "Learn about DK Plastering and Finishers — a Cape Town plastering company with over 15 years of experience delivering quality interior and exterior finishes."
+  },
+  "hero": {
+    "label": "Our Story",
+    "heading": "Built on Craft, Driven by Quality",
+    "subheading": "DK Plastering and Finishers has been delivering quality plastering and finishing work across Cape Town for over 15 years. We're a small, skilled team that takes pride in every surface we touch."
+  },
+  "story": {
+    "label": "Who We Are",
+    "heading": "A Cape Town Trade Business Built the Right Way",
+    "paragraphs": [
+      "DK Plastering and Finishers was founded on a simple belief: that good plastering is the foundation of a great finish. Before paint, before tiles, before anything else — the walls have to be right.",
+      "We've spent over 15 years refining our craft across hundreds of Cape Town homes and commercial properties. From new builds in the Southern Suburbs to renovations in the City Bowl, we bring the same level of care and precision to every job, regardless of size.",
+      "We're not a large company, and that's intentional. A smaller team means better oversight, more consistent quality, and a direct relationship with the people doing the work. When you hire DK Plastering, you get experienced tradespeople on site — not subcontractors."
+    ]
+  },
+  "values": {
+    "label": "What We Stand For",
+    "heading": "Our Values",
+    "items": [
+      {
+        "id": "val-1",
+        "title": "Quality First",
+        "description": "We don't cut corners. Every surface is properly prepared, every coat applied correctly, and every finish inspected before we leave."
+      },
+      {
+        "id": "val-2",
+        "title": "Honest Pricing",
+        "description": "Our quotes are clear and itemised. No hidden costs, no surprises. You know exactly what you're paying for before work begins."
+      },
+      {
+        "id": "val-3",
+        "title": "Reliable & On Time",
+        "description": "We show up when we say we will and finish when we say we will. Respecting your time and your home is non-negotiable."
+      },
+      {
+        "id": "val-4",
+        "title": "Clean & Tidy",
+        "description": "We treat your property with care. We protect surfaces, clean up daily, and leave your home in better condition than we found it."
+      }
+    ]
+  },
+  "experience": {
+    "label": "By the Numbers",
+    "heading": "15 Years of Experience",
+    "subheading": "A track record built one project at a time.",
+    "stats": [
+      {
+        "id": "exp-1",
+        "value": "15+",
+        "label": "Years in Business"
+      },
+      {
+        "id": "exp-2",
+        "value": "500+",
+        "label": "Projects Completed"
+      },
+      {
+        "id": "exp-3",
+        "value": "Cape Town",
+        "label": "& Surrounds"
+      },
+      {
+        "id": "exp-4",
+        "value": "100%",
+        "label": "Owner-Supervised Work"
+      }
+    ]
+  },
+  "team": {
+    "label": "The Team",
+    "heading": "Experienced Tradespeople",
+    "subheading": "Every member of our team is trained, experienced, and takes pride in their work.",
+    "members": [
+      {
+        "id": "team-1",
+        "name": "Deon Kruger",
+        "role": "Founder & Lead Plasterer",
+        "bio": "Deon has been plastering for over 20 years. He founded DK Plastering with the goal of building a trade business that homeowners could genuinely trust — one where quality and reliability aren't optional extras."
+      },
+      {
+        "id": "team-2",
+        "name": "Kyle van der Merwe",
+        "role": "Senior Plasterer",
+        "bio": "Kyle brings 12 years of experience to every project. Specialising in interior skimming and fine finishing, he's the reason our walls look as good as they do."
+      },
+      {
+        "id": "team-3",
+        "name": "Ashraf Davids",
+        "role": "Exterior Specialist",
+        "bio": "Ashraf leads all exterior render and waterproofing work. His attention to substrate preparation and mix ratios is what makes our exterior finishes last."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Work With Us?",
+    "body": "Get in touch for a free, no-obligation quote. We'll visit your property, assess the work, and give you a clear price.",
+    "buttonLabel": "Get a Free Quote"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "title": "Project Gallery — DK Plastering and Finishers",
+    "description": "Browse completed plastering and finishing projects by DK Plastering and Finishers in Cape Town. Interior, exterior, skimming, waterproofing and repair work."
+  },
+  "hero": {
+    "label": "Our Work",
+    "heading": "Project Gallery",
+    "subheading": "A selection of completed projects across Cape Town. Every job is finished to the same standard — smooth, durable, and built to last."
+  },
+  "note": {
+    "heading": "Have your own photos?",
+    "body": "These are placeholder images. Replace them with your own project photos using the image swap tool — click any image to update it."
+  },
+  "categories": [
+    {
+      "id": "cat-interior",
+      "label": "Interior Plastering",
+      "projects": [
+        {
+          "id": "proj-int-1",
+          "title": "Lounge Replaster",
+          "location": "Claremont, Cape Town",
+          "description": "Full interior replaster of a lounge and dining area in a 1980s home. Walls stripped, re-bonded, and finished to a smooth paint-ready surface.",
+          "beforeAlt": "Cracked and damaged lounge walls before plastering",
+          "afterAlt": "Smooth finished lounge walls after plastering"
+        },
+        {
+          "id": "proj-int-2",
+          "title": "New Build Interior",
+          "location": "Pinelands, Cape Town",
+          "description": "Interior plastering for a new residential build — all walls and ceilings plastered and finished ahead of painting.",
+          "beforeAlt": "Bare brick interior walls before plastering",
+          "afterAlt": "Smooth plastered interior walls ready for paint"
+        }
+      ]
+    },
+    {
+      "id": "cat-exterior",
+      "label": "Exterior Plastering",
+      "projects": [
+        {
+          "id": "proj-ext-1",
+          "title": "Exterior Render",
+          "location": "Kenilworth, Cape Town",
+          "description": "Full exterior re-render on a double-storey home. Old render removed, substrate prepared, and new cement render applied and finished.",
+          "beforeAlt": "Rough unfinished exterior wall before plastering",
+          "afterAlt": "Clean smooth rendered exterior wall after plastering"
+        }
+      ]
+    },
+    {
+      "id": "cat-skimming",
+      "label": "Skimming & Smoothing",
+      "projects": [
+        {
+          "id": "proj-skim-1",
+          "title": "Bedroom Skim Coat",
+          "location": "Observatory, Cape Town",
+          "description": "Skim coat applied over existing plaster in three bedrooms of an older home. Walls transformed from rough and uneven to perfectly smooth.",
+          "beforeAlt": "Old rough uneven bedroom walls before skimming",
+          "afterAlt": "Smooth skimmed bedroom walls after finishing"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "heading": "Like What You See?",
+    "body": "Get in touch for a free, no-obligation quote on your project.",
+    "buttonLabel": "Request a Quote"
+  }
+}

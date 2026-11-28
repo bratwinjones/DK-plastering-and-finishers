@@ -1,0 +1,4 @@
+# Cloudflare Pages redirect rules
+# The site is a single-page app, so any non-file route falls back to index.html.
+
+/*    /index.html   200

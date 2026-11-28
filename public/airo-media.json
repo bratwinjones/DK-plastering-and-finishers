@@ -1,0 +1,117 @@
+{
+  "services/skimming-smoothing": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1371313895"
+  },
+  "gallery/project-2": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/185216372"
+  },
+  "services/interior-plastering": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1374578693"
+  },
+  "gallery/project-6": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/459091889"
+  },
+  "gallery/project-4": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/951131132"
+  },
+  "services/waterproofing": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1438932215"
+  },
+  "services/exterior-plastering": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2227814821"
+  },
+  "gallery/project-3": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2287523010"
+  },
+  "gallery/project-5": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2226473073"
+  },
+  "pages/home/hero": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/83267614"
+  },
+  "gallery/project-1": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1448705254"
+  },
+  "services/repairs-patching": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2237429010"
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-transparent-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png",
+    "lightSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/de2d8161-6d03-4bc8-aa86-717071881ffe/horizontal-transparent-c621526b-ca25-4cfd-a8db-433e63ecc948/logo-logo.png",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/c11ae907-7001-4fb0-8d82-961e2b33e172/transparent-aeceb181-3545-430b-b263-65f30d151f58/logo-logo.png"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/269eef2b-12b8-4721-b072-16925b394faa/favicon-transparent-f698b22e-2c94-4d3c-a795-41f9dfca4a39/logo-logo.png",
+    "lightSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8ab55e11-dabf-4389-a76b-b8671acc02d0/session/269eef2b-12b8-4721-b072-16925b394faa/favicon-transparent-f698b22e-2c94-4d3c-a795-41f9dfca4a39/logo-logo.png"
+  },
+  "gallery/before-cracks": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2273302540"
+  },
+  "gallery/after-smooth-interior": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2157776453"
+  },
+  "gallery/before-rough-exterior": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2292608439"
+  },
+  "gallery/after-exterior-render": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2281106431"
+  },
+  "gallery/before-old-walls": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2251385460"
+  },
+  "gallery/after-skimmed-room": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2159485635"
+  },
+  "pages/about/hero": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2151740798"
+  },
+  "pages/about/craftsmanship": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2240950836"
+  },
+  "testimonials/sarah-van-der-berg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/818612864"
+  },
+  "testimonials/mark-hendricks": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1778368751"
+  },
+  "testimonials/priya-naidoo": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1347544403"
+  },
+  "testimonials/james-olivier": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/856410942"
+  },
+  "testimonials/anita-botha": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2233625134"
+  },
+  "testimonials/tariq-davids": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1062523166"
+  }
+}
