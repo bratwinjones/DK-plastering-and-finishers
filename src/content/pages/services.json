@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "title": "Our Services — DK Plastering and Finishers",
+    "description": "Professional plastering and finishing services in Cape Town. Interior plastering, exterior render, skimming, waterproofing, and repairs for residential clients."
+  },
+  "hero": {
+    "label": "What We Offer",
+    "heading": "Plastering & Finishing Services",
+    "subheading": "Every service we offer is backed by years of hands-on experience and a commitment to quality that shows in the finish."
+  },
+  "services": [
+    {
+      "id": "svc-interior",
+      "title": "Interior Plastering",
+      "tagline": "Smooth, paint-ready walls from the inside out.",
+      "description": "We apply interior plaster to new builds and renovation projects with precision and care. Our team prepares surfaces thoroughly, applies the correct plaster mix, and finishes to a smooth, even surface ready for painting or tiling. Whether it's a single room or an entire home, the result is consistent and built to last.",
+      "features": [
+        "New build and renovation plastering",
+        "Smooth and textured finishes",
+        "Ceiling and wall plastering",
+        "Paint-ready surface preparation"
+      ],
+      "imageAlt": "Interior plastering work on residential walls"
+    },
+    {
+      "id": "svc-exterior",
+      "title": "Exterior Plastering",
+      "tagline": "Durable render that protects and impresses.",
+      "description": "Exterior plaster does more than look good — it shields your home from wind, rain, and moisture. We apply render that bonds properly to the substrate, resists cracking, and holds its finish over time. Ideal for new builds, extensions, and homes that need a fresh exterior look.",
+      "features": [
+        "Cement and acrylic render",
+        "Rough and smooth exterior finishes",
+        "New build and extension plastering",
+        "Long-lasting weather resistance"
+      ],
+      "imageAlt": "Exterior plastering on a Cape Town home"
+    },
+    {
+      "id": "svc-skimming",
+      "title": "Skimming & Smoothing",
+      "tagline": "Transform uneven walls into a flawless canvas.",
+      "description": "Older homes, renovated spaces, and walls with surface imperfections benefit enormously from a fine skim coat. We apply a thin, even layer of finishing plaster over existing surfaces to create a perfectly smooth base — ideal before painting, wallpapering, or tiling.",
+      "features": [
+        "Fine skim coat application",
+        "Over existing plaster and plasterboard",
+        "Ideal for older homes and renovations",
+        "Seamless, paint-ready finish"
+      ],
+      "imageAlt": "Skimming and smoothing plaster wall"
+    },
+    {
+      "id": "svc-waterproofing",
+      "title": "Waterproofing",
+      "tagline": "Keep moisture out where it matters most.",
+      "description": "Water ingress causes serious structural damage over time. We apply professional waterproofing solutions to external walls, foundations, wet rooms, and below-grade surfaces — stopping moisture before it becomes a problem. Our waterproofing systems are compatible with plastering and painting finishes.",
+      "features": [
+        "External wall waterproofing",
+        "Basement and foundation treatment",
+        "Wet room and bathroom waterproofing",
+        "Compatible with plaster and paint finishes"
+      ],
+      "imageAlt": "Waterproofing application on exterior wall"
+    },
+    {
+      "id": "svc-repairs",
+      "title": "Repairs & Patching",
+      "tagline": "Invisible repairs that match your existing finish.",
+      "description": "Cracks, holes, and damaged plaster are more than cosmetic issues — left untreated, they worsen over time. We repair damaged plaster seamlessly, matching the texture and finish of the surrounding surface so repairs are invisible once painted. Suitable for hairline cracks, impact damage, and larger structural repairs.",
+      "features": [
+        "Hairline and structural crack repair",
+        "Impact and hole patching",
+        "Texture and finish matching",
+        "Suitable for interior and exterior surfaces"
+      ],
+      "imageAlt": "Wall repair and patching work"
+    }
+  ],
+  "process": {
+    "label": "How It Works",
+    "heading": "Our Process",
+    "subheading": "From first contact to final finish, we keep things simple and transparent.",
+    "steps": [
+      {
+        "id": "step-1",
+        "number": "01",
+        "title": "Free Quote",
+        "description": "We visit your property, assess the scope of work, and provide a clear, itemised quote — no hidden costs."
+      },
+      {
+        "id": "step-2",
+        "number": "02",
+        "title": "Preparation",
+        "description": "We prepare surfaces properly before any plaster is applied. Good preparation is the foundation of a lasting finish."
+      },
+      {
+        "id": "step-3",
+        "number": "03",
+        "title": "Application",
+        "description": "Our team applies plaster using the right materials and techniques for your specific surface and finish requirement."
+      },
+      {
+        "id": "step-4",
+        "number": "04",
+        "title": "Final Finish",
+        "description": "We sand, smooth, and inspect the finished surface before handover. You only sign off when you're satisfied."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Not Sure Which Service You Need?",
+    "body": "Get in touch and we'll assess your walls, recommend the right approach, and give you a free quote.",
+    "buttonLabel": "Get a Free Quote"
+  }
+}

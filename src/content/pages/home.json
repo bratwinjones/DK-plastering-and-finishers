@@ -1,0 +1,173 @@
+{
+  "hero": {
+    "headline": "Expert Plastering & Finishing in Cape Town",
+    "subheading": "Smooth walls, flawless finishes, and lasting results — delivered by skilled tradespeople who take pride in every job.",
+    "cta": "Get a Free Quote",
+    "ctaLink": "/contact"
+  },
+  "services": {
+    "sectionLabel": "What We Do",
+    "heading": "Our Services",
+    "subheading": "From new builds to renovations, we deliver quality plastering and finishing across Cape Town.",
+    "items": [
+      {
+        "id": "svc-1",
+        "title": "Interior Plastering",
+        "description": "Precision interior plastering for new builds and renovations. We prepare, apply, and finish walls to a smooth, paint-ready surface — every time.",
+        "imageAlt": "Interior plastering work on residential walls"
+      },
+      {
+        "id": "svc-2",
+        "title": "Exterior Plastering",
+        "description": "Durable exterior render that protects your home from the elements while giving it a clean, professional finish.",
+        "imageAlt": "Exterior plastering on a Cape Town home"
+      },
+      {
+        "id": "svc-3",
+        "title": "Skimming & Smoothing",
+        "description": "Transform rough, uneven walls with a fine skim coat — the fastest way to get walls ready for paint.",
+        "imageAlt": "Smooth skim coat plaster finish"
+      },
+      {
+        "id": "svc-4",
+        "title": "Waterproofing",
+        "description": "Specialist waterproofing treatments for walls, basements, and wet areas — keeping moisture out for good.",
+        "imageAlt": "Waterproofing treatment on exterior wall"
+      },
+      {
+        "id": "svc-5",
+        "title": "Repairs & Patching",
+        "description": "Cracks, holes, and damaged plaster repaired to match the surrounding surface — seamlessly and durably.",
+        "imageAlt": "Plaster crack repair and patching work"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "id": "stat-1",
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "id": "stat-2",
+        "value": "500+",
+        "label": "Projects Completed"
+      },
+      {
+        "id": "stat-3",
+        "value": "100%",
+        "label": "Satisfaction Guarantee"
+      },
+      {
+        "id": "stat-4",
+        "value": "Cape Town",
+        "label": "Based & Operated"
+      }
+    ]
+  },
+  "gallery": {
+    "sectionLabel": "Our Work",
+    "heading": "Recent Projects",
+    "subheading": "A selection of completed plastering and finishing work across Cape Town.",
+    "items": [
+      {
+        "id": "gal-1",
+        "title": "Interior Replaster",
+        "category": "Interior",
+        "imageAlt": "Finished plastered room interior clean white walls"
+      },
+      {
+        "id": "gal-2",
+        "title": "Exterior Render",
+        "category": "Exterior",
+        "imageAlt": "Exterior rendered house Cape Town modern residential"
+      },
+      {
+        "id": "gal-3",
+        "title": "Skim Coat Finish",
+        "category": "Skimming",
+        "imageAlt": "Smooth plaster wall texture detail close up"
+      },
+      {
+        "id": "gal-4",
+        "title": "Application Detail",
+        "category": "Interior",
+        "imageAlt": "Plastering contractor worker applying plaster wall"
+      },
+      {
+        "id": "gal-5",
+        "title": "Renovation Ready",
+        "category": "Interior",
+        "imageAlt": "Renovated home interior fresh plaster paint ready"
+      },
+      {
+        "id": "gal-6",
+        "title": "Exterior Repair",
+        "category": "Exterior",
+        "imageAlt": "Building construction plastering exterior wall render"
+      }
+    ]
+  },
+  "testimonials": {
+    "sectionLabel": "What Clients Say",
+    "heading": "Trusted by Cape Town Homeowners",
+    "subheading": "We let our work — and our clients — speak for themselves.",
+    "items": [
+      {
+        "id": "tst-1",
+        "name": "Sarah van der Berg",
+        "location": "Claremont",
+        "rating": 5,
+        "quote": "DK Plastering did a full interior replaster on our 1970s home. The finish is absolutely flawless — you'd never know the walls were in such bad shape before. Deon and his team were professional, tidy, and finished on time. Highly recommend.",
+        "avatarSlot": "/airo-assets/images/testimonials/sarah-van-der-berg"
+      },
+      {
+        "id": "tst-2",
+        "name": "Mark Hendricks",
+        "location": "Kenilworth",
+        "rating": 5,
+        "quote": "We had significant cracking on our exterior render after the wet season. DK came out, assessed the damage, and gave us a clear quote with no surprises. The repair work is seamless — you can't tell where the old render ends and the new begins.",
+        "avatarSlot": "/airo-assets/images/testimonials/mark-hendricks"
+      },
+      {
+        "id": "tst-3",
+        "name": "Priya Naidoo",
+        "location": "Pinelands",
+        "rating": 5,
+        "quote": "Used DK Plastering for a full skim coat on our new build before painting. The team was efficient, the quality was excellent, and they cleaned up properly every day. Our painter commented on how well-prepared the walls were. Will use again.",
+        "avatarSlot": "/airo-assets/images/testimonials/priya-naidoo"
+      },
+      {
+        "id": "tst-4",
+        "name": "James Olivier",
+        "location": "Observatory",
+        "rating": 5,
+        "quote": "Honest pricing, quality workmanship, and they actually showed up when they said they would — which is rare. The bathroom waterproofing they did two years ago is still holding perfectly. Wouldn't use anyone else.",
+        "avatarSlot": "/airo-assets/images/testimonials/james-olivier"
+      },
+      {
+        "id": "tst-5",
+        "name": "Anita Botha",
+        "location": "Rondebosch",
+        "rating": 5,
+        "quote": "From the initial quote to the final walkthrough, DK Plastering were a pleasure to deal with. The interior plastering on our renovation is perfect. Our architect was impressed with the standard of finish.",
+        "avatarSlot": "/airo-assets/images/testimonials/anita-botha"
+      },
+      {
+        "id": "tst-6",
+        "name": "Tariq Davids",
+        "location": "Wynberg",
+        "rating": 5,
+        "quote": "Had DK in to repair some serious water damage on our lounge walls. They identified the source of the problem, sorted the waterproofing, and replastered the affected areas. Excellent work from start to finish.",
+        "avatarSlot": "/airo-assets/images/testimonials/tariq-davids"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready for Walls You'll Love?",
+    "body": "Get a free, no-obligation quote from Cape Town's trusted plastering specialists. We'll visit your property and give you a clear price — no hidden costs.",
+    "primaryCta": "Request a Free Quote",
+    "secondaryCta": "View Our Services"
+  }
+}
